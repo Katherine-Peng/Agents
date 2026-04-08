@@ -63,6 +63,22 @@ Browse the agents below and copy/adapt the ones you need!
 
 See the [Multi-Tool Integrations](#-multi-tool-integrations) section below for full details.
 
+
+### Option 4: Install with agent-add (cross-host, one command)
+
+[agent-add](https://github.com/pea3nut/agent-get) is a cross-host AI agent installer that auto-detects your AI host (18 supported: Claude Code, Cursor, Claude Desktop, Windsurf, GitHub Copilot, Gemini, Roo Code, Kilo Code, Qwen Code, OpenCode, Kiro, Codex, and more) and writes each agent file to the correct sub-agent directory. Unlike Option 1 / Option 3, there is nothing to clone and no shell script to run — pick only the agents you want:
+
+```bash
+# Install a single agent (replace <category>/<agent-file>.md with any path from the roster below)
+npx -y agent-add --sub-agent 'https://raw.githubusercontent.com/msitarzewski/agency-agents/main/<category>/<agent-file>.md'
+```
+
+Example — install the Backend Architect:
+
+```bash
+npx -y agent-add --sub-agent 'https://raw.githubusercontent.com/msitarzewski/agency-agents/main/engineering/engineering-backend-architect.md'
+```
+
 ---
 
 ## 🎨 The Agency Roster
