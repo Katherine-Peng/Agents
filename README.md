@@ -44,24 +44,22 @@ Each agent file contains:
 
 Browse the agents below and copy/adapt the ones you need!
 
-### Option 3: Use with Other Tools (Cursor, Aider, Windsurf, Gemini CLI, OpenCode, Kimi Code)
+### Option 3: Use with Other Tools via agent-add (Cursor, Windsurf, Claude Desktop, and 15+ more)
+
+[agent-add](https://github.com/pea3nut/agent-get) auto-detects your AI host (18 supported: Cursor, Claude Code, Claude Desktop, Windsurf, GitHub Copilot, Gemini, Roo Code, Kilo Code, Qwen Code, OpenCode, Kiro, Codex, and more) and installs any agent from this repo as a sub-agent to the right directory — no clone, no script.
 
 ```bash
-# Step 1 -- generate integration files for all supported tools
-./scripts/convert.sh
-
-# Step 2 -- install interactively (auto-detects what you have installed)
-./scripts/install.sh
-
-# Or target a specific tool directly
-./scripts/install.sh --tool cursor
-./scripts/install.sh --tool copilot
-./scripts/install.sh --tool aider
-./scripts/install.sh --tool windsurf
-./scripts/install.sh --tool kimi
+# Install a specific agent (replace <category>/<agent-file>.md with any path from the roster below)
+npx -y agent-add --sub-agent 'https://raw.githubusercontent.com/msitarzewski/agency-agents/main/<category>/<agent-file>.md'
 ```
 
-See the [Multi-Tool Integrations](#-multi-tool-integrations) section below for full details.
+Example — install the Backend Architect:
+
+```bash
+npx -y agent-add --sub-agent 'https://raw.githubusercontent.com/msitarzewski/agency-agents/main/engineering/engineering-backend-architect.md'
+```
+
+For the legacy script-based flow (`scripts/convert.sh` + `scripts/install.sh`), see the [Multi-Tool Integrations](#-multi-tool-integrations) section below.
 
 ---
 
